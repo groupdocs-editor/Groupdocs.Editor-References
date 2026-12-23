@@ -3,7 +3,7 @@ title: Version
 second_title: GroupDocs.Editor for .NET API Reference
 description: Returns internal version of this GIF image version is extracted from header
 type: docs
-weight: 30
+weight: 40
 url: /net/groupdocs.editor.htmlcss.resources.images.raster/gifimage/version/
 ---
 ## GifImage.Version property

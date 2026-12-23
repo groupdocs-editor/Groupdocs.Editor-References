@@ -83,18 +83,19 @@ using (FileStream fs = new FileStream("input.docx", FileMode.Open, FileAccess.Re
 
 ---
 
-## Editor(Stream, ILoadOptions) {#constructor_2}
+## Editor(Stream, ILoadOptions, ILogger) {#constructor_2}
 
 Initializes new Editor instance with specified input document (as a stream) with its load options.
 
 ```csharp
-public Editor(Stream document, ILoadOptions loadOptions)
+public Editor(Stream document, ILoadOptions loadOptions, ILogger logger = null)
 ```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | document | Stream | Stream that contains document content. Should not be null. |
 | loadOptions | ILoadOptions | Document load options. May be null. |
+| logger | ILogger | Allows to specify a custom logger |
 
 ### Exceptions
 
@@ -126,24 +127,26 @@ using (FileStream fs = new FileStream("input.docx", FileMode.Open, FileAccess.Re
 ### See Also
 
 * interface [ILoadOptions](../../../groupdocs.editor.options/iloadoptions)
+* interface [ILogger](../../../groupdocs.editor.logging/ilogger)
 * class [Editor](../../editor)
 * namespace [GroupDocs.Editor](../../../groupdocs.editor)
 * assembly [GroupDocs.Editor](../../../)
 
 ---
 
-## Editor(string, ILoadOptions) {#constructor_4}
+## Editor(string, ILoadOptions, ILogger) {#constructor_4}
 
 Initializes new Editor instance with specified input document (as a full file path) with its load options.
 
 ```csharp
-public Editor(string filePath, ILoadOptions loadOptions)
+public Editor(string filePath, ILoadOptions loadOptions, ILogger logger = null)
 ```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | filePath | String | Full path to the file. Should not be null, empty or contain only whitespaces. Should be valid, and file should exist. |
 | loadOptions | ILoadOptions | Document load options. May be null. |
+| logger | ILogger | Allows to specify a custom logger |
 
 ### Exceptions
 
@@ -173,6 +176,7 @@ using (Editor editor = new Editor(filePath, loadOptions))
 ### See Also
 
 * interface [ILoadOptions](../../../groupdocs.editor.options/iloadoptions)
+* interface [ILogger](../../../groupdocs.editor.logging/ilogger)
 * class [Editor](../../editor)
 * namespace [GroupDocs.Editor](../../../groupdocs.editor)
 * assembly [GroupDocs.Editor](../../../)

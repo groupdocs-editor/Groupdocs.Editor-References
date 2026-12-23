@@ -3,7 +3,7 @@ title: IsValid
 second_title: GroupDocs.Editor for .NET API Reference
 description: Checks whether specified stream is a valid GIF image
 type: docs
-weight: 40
+weight: 50
 url: /net/groupdocs.editor.htmlcss.resources.images.raster/gifimage/isvalid/
 ---
 ## IsValid(Stream) {#isvalid}

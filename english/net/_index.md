@@ -5,7 +5,7 @@ weight: 10
 url: /net/
 description: GroupDocs.Editor for .NET API References contain examples, code snippets, and API documentation. It provides namespaces, classes, interfaces, and other API details.
 is_root: true
-version: "26.6.1"
+version: "26.12"
 ---
 ## Namespaces
 
@@ -25,6 +25,7 @@ version: "26.6.1"
 | [GroupDocs.Editor.HtmlCss.Resources.Images.Vector](./groupdocs.editor.htmlcss.resources.images.vector) | The GroupDocs.Editor.HtmlCss.Resources.Images.Vector namespace provides classes that represent only vector image resources. |
 | [GroupDocs.Editor.HtmlCss.Resources.Textual](./groupdocs.editor.htmlcss.resources.textual) | The GroupDocs.Editor.HtmlCss.Resources.Textual namespace provides classes that represent text resources. |
 | [GroupDocs.Editor.HtmlCss.Serialization](./groupdocs.editor.htmlcss.serialization) | The GroupDocs.Editor.HtmlCss.Serialization namespace provides types, that are responsible for tuning HTML and CSS markup serialization process. |
+| [GroupDocs.Editor.Logging](./groupdocs.editor.logging) | The GroupDocs.Editor.Logging namespace provides classes to customize logging behaviour. |
 | [GroupDocs.Editor.Metadata](./groupdocs.editor.metadata) | The GroupDocs.Editor.Metadata namespace provides classes for describing basic document properties dependent on document type. |
 | [GroupDocs.Editor.Options](./groupdocs.editor.options) | The GroupDocs.Editor.Options namespace provides interfaces for load and save options. |
 | [GroupDocs.Editor.Words.FieldManagement](./groupdocs.editor.words.fieldmanagement) | Contains classes and interfaces related to the management and manipulation of form fields within documents. This namespace provides functionality to work with various types of form fields, such as text fields, checkboxes, dropdowns, etc., allowing users to interact with and modify form fields programmatically. |

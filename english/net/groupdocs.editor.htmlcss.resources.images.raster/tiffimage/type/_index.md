@@ -3,7 +3,7 @@ title: Type
 second_title: GroupDocs.Editor for .NET API Reference
 description: Returns Tiffgroupdocs.editor.htmlcss.resources.images/imagetype/tiff
 type: docs
-weight: 20
+weight: 30
 url: /net/groupdocs.editor.htmlcss.resources.images.raster/tiffimage/type/
 ---
 ## TiffImage.Type property

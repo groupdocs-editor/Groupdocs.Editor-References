@@ -3,7 +3,7 @@ title: Type
 second_title: GroupDocs.Editor for .NET API Reference
 description: Returns ImageType.Gif
 type: docs
-weight: 20
+weight: 30
 url: /net/groupdocs.editor.htmlcss.resources.images.raster/gifimage/type/
 ---
 ## GifImage.Type property
